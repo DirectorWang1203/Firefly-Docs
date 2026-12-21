@@ -1,7 +1,7 @@
 ---
 title: Firefly 模板部署经验分享
 published: 2026-07-30
-pinned: true
+pinned: false
 description: 记录博主部署本站的全部详细过程，以及一些可供参考的意见，如果您为部署 Firefly 模板而来，希望能够对您有所帮助。
 image: ../images/firefly/firefly-deploy-system/firefly-deploy-system.png
 tags: [Firefly, 指南, 部署]
